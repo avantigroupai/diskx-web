@@ -21,10 +21,17 @@
 <meta name="keywords" content="mac disk space analyzer, disk usage analyzer macOS, disk explorer mac, treemap disk visualizer, find large files mac, free up disk space macbook, what is System Data on Mac, Disk Inventory X alternative, DaisyDisk alternative, GrandPerspective alternative, OmniDiskSweeper alternative, WizTree for Mac, ncdu GUI, open source mac disk cleaner, storage analyzer">
 <link rel="canonical" href="https://avantigroupai.github.io/diskx-web/">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="DiskX by Avanti Group AI">
 <meta property="og:title" content="DiskX — macOS disk space analyzer & disk explorer">
 <meta property="og:description" content="Free, open-source disk space analyzer for macOS. A treemap plus a keyboard-first explorer that sorts by what's safe to delete first.">
 <meta property="og:url" content="https://avantigroupai.github.io/diskx-web/">
+<meta property="og:image" content="https://raw.githubusercontent.com/avantigroupai/DiskX/main/docs/screenshot.png">
+<meta property="og:image:alt" content="DiskX macOS disk space analyzer showing the reclaim-sorted file list, squarified treemap, and capacity Truth Bar">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="DiskX — macOS disk space analyzer & disk explorer">
+<meta name="twitter:description" content="Free, open-source disk space analyzer for macOS by Avanti Group AI. A treemap plus a keyboard-first explorer that sorts by what's safe to delete first.">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/avantigroupai/DiskX/main/docs/screenshot.png">
+<meta name="twitter:image:alt" content="DiskX macOS disk space analyzer showing the reclaim-sorted file list, squarified treemap, and capacity Truth Bar">
 <link rel="alternate" type="text/plain" href="/diskx-web/llms.txt" title="LLM-readable summary">
 <script type="application/ld+json">
 {
@@ -42,9 +49,25 @@
       "description": "Free, open-source macOS disk space analyzer and disk explorer. Combines a squarified treemap with a keyboard-first file browser that sorts by what is safe to delete first rather than by raw size. All analysis is on-device; no telemetry and no network calls.",
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
       "downloadUrl": "https://github.com/avantigroupai/DiskX/releases/latest",
-      "installUrl": "https://github.com/avantigroupai/DiskX/releases/download/1.0.3/DiskX-1.0.3.dmg",
-      "softwareVersion": "1.0.3",
+      "installUrl": "https://github.com/avantigroupai/DiskX/releases/download/1.0.7/DiskX-1.0.7.dmg",
+      "softwareVersion": "1.0.7",
       "datePublished": "2026-08-11",
+      "dateModified": "2026-10-06",
+      "author": {
+        "@type": "Organization",
+        "name": "Avanti Group AI",
+        "url": "https://avantigroup.ai/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Avanti Group AI",
+        "url": "https://avantigroup.ai/"
+      },
+      "sameAs": [
+        "https://github.com/avantigroupai/DiskX",
+        "https://github.com/avantigroupai/diskx-web",
+        "https://avantigroupai.github.io/"
+      ],
       "isAccessibleForFree": true,
       "license": "https://github.com/avantigroupai/DiskX",
       "codeRepository": "https://github.com/avantigroupai/DiskX",
@@ -411,7 +434,7 @@
     <h1>The disk visualizer macOS <span class="muted">never shipped.</span></h1>
     <p class="lede">Every analyzer sorts by raw size — which parks <em>/System</em> and your photo library at the top, while the 40&nbsp;GB of caches you could delete right now sits three levels deep. DiskX sorts by the only question that matters: <strong>what should I delete first?</strong></p>
     <div class="hero-cta">
-      <a class="btn btn-primary" href="https://github.com/avantigroupai/DiskX/releases/download/1.0.3/DiskX-1.0.3.dmg">
+      <a class="btn btn-primary" href="https://github.com/avantigroupai/DiskX/releases/download/1.0.7/DiskX-1.0.7.dmg">
         <svg class="icon" viewBox="0 0 24 24" style="width:16px;height:16px"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14"/></svg>
         Download for macOS
       </a>
@@ -777,16 +800,16 @@
     <h2>Get your disk space back.</h2>
     <p>Free and open source. Requires macOS 14 Sonoma or later — universal for Apple Silicon and Intel.</p>
     <div class="cta-actions">
-      <a class="btn btn-primary" href="https://github.com/avantigroupai/DiskX/releases/download/1.0.3/DiskX-1.0.3.dmg">
+      <a class="btn btn-primary" href="https://github.com/avantigroupai/DiskX/releases/download/1.0.7/DiskX-1.0.7.dmg">
         <svg class="icon" viewBox="0 0 24 24" style="width:16px;height:16px"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14"/></svg>
-        Download DiskX 1.0.3 (.dmg)
+        Download DiskX 1.0.7 (.dmg)
       </a>
       <a class="btn btn-ghost" href="https://github.com/avantigroupai/DiskX">View source on GitHub</a>
     </div>
 
     <div class="install">
       <h3>Opening it the first time</h3>
-      <p><strong>1.0.3 is the notarized build of the 1.0.2 security release</strong> — which fixes a reproducible crash that let any scanned folder abort the app, and hardens the deletion path. Drag it to Applications and open it: no right-click → Open, no <span class="mono">xattr</span>, no Privacy &amp; Security detour. It is Developer ID signed, notarized by Apple and stapled — both the DMG and the app inside it, so first launch works offline too.</p>
+      <p><strong>DiskX 1.0.7</strong> (released 2026-10-06) fixes Truth Bar capacity-strip edge rendering and adds interactive column-header, breadcrumb, and context-menu sort controls on top of earlier security and QA hardening releases. Drag it to Applications and open it: no right-click → Open, no <span class="mono">xattr</span>, no Privacy &amp; Security detour. It is Developer ID signed, notarized by Apple and stapled — both the DMG and the app inside it, so first launch works offline too.</p>
       <p style="margin-top:16px">To scan <span class="mono">~/Library</span> and system paths, grant <strong>Full Disk Access</strong> in System Settings → Privacy &amp; Security. Without it DiskX shows an honest “unreadable folders” chip instead of silently undercounting.</p>
       <h3 style="margin-top:28px">Or build from source</h3>
       <div class="codeblock" style="margin-top:16px">
